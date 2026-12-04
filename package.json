@@ -1,0 +1,17 @@
+{
+  "name": "sygnal-vat-check",
+  "version": "0.1.0",
+  "description": "Check a NIP in the Polish VAT taxpayer register (Wykaz podatników VAT) from the command line, with three explicit outcomes.",
+  "type": "module",
+  "bin": {
+    "sygnal-vat-check": "bin/sygnal-vat-check.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "private": true
+}
